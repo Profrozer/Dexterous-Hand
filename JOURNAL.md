@@ -7,6 +7,21 @@
 # **Total Time Logged:** 1Day & 1hr [25hrs]
 **Software:** Autodesk Fusion  
 
+## Entry 11 — November 30, 2026
+* **Time Spent:** 1hr
+* **What I Worked On:**
+  * Added standoffs and tendon path to control knuckle rotation
+  * Added few details
+* **Screenshot:**
+  [WILL UPLOAD PROGRESS OF TODAY SESSION ONCE DEX HAND IS FULLY COMPLETED]
+
+## Entry 10 — November 29, 2026 [Last night]
+* **Time Spent:** 1hr
+* **What I Worked On:**
+  * Worked on the last DOF on the finger knuckle
+* **Screenshot:**
+  [WILL UPLOAD PROGRESS OF TODAY SESSION ONCE DEX HAND IS FULLY COMPLETED]
+
 ## Entry 9 — November 27-28, 2026
 * **Time Spent:** 4hrs
 * **What I Worked On:**
