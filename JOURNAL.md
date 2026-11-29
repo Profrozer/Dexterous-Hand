@@ -4,11 +4,11 @@
 * But all will be revealed in here as said.
 * **Images that was shown in readme are old and just used for testing how dexterous hand works**
 
-# **Total Time Logged:** 1Day & 1hr [25hrs]
+# **Total Time Logged:** 1Day & 4hrs [29hrs]
 **Software:** Autodesk Fusion  
 
 ## Entry 11 — November 30, 2026
-* **Time Spent:** 1hr
+* **Time Spent:** 2hrs
 * **What I Worked On:**
   * Added standoffs and tendon path to control knuckle rotation
   * Added few details
