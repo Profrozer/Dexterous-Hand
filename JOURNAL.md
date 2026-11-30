@@ -4,9 +4,17 @@
 * But all will be revealed in here as said.
 * **Images that was shown in readme are old and just used for testing how dexterous hand works**
 
-# **Total Time Logged:** 1Day & 4hrs [29hrs]
+# **Total Time Logged:** 1Day,6hrs & 20mins [31.25hrs]
 **Software:** Autodesk Fusion  
 
+## Entry 12 — December 1, 2026
+* **Time Spent:** 2hrs and 20mins
+* **What I Worked On:**
+  * Issue: Tendon are exposed on the back of the finger during retraction
+  * Fix: Hid the tendon in the inner profile and a guide rail to lead to avoid being exposed
+* **Screenshot:**
+  [WILL UPLOAD PROGRESS OF TODAY SESSION ONCE DEX HAND IS FULLY COMPLETED]
+  
 ## Entry 11 — November 30, 2026
 * **Time Spent:** 2hrs
 * **What I Worked On:**
