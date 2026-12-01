@@ -7,6 +7,15 @@
 # **Total Time Logged:** 1Day,6hrs & 20mins [31.25hrs]
 **Software:** Autodesk Fusion  
 
+## Entry 13 — December 2, 2026
+* **Time Spent:** 1hr
+* **What I Worked On:**
+   * Pathways in finger is fully ready
+   * Future plan: Downscale finger size to a more slimmer version (Realized It could be so much better) 
+   For now I will just implement this into the palm (Ltr night's work)
+* **Screenshot:**
+  [WILL UPLOAD PROGRESS OF TODAY SESSION ONCE DEX HAND IS FULLY COMPLETED]
+
 ## Entry 12 — December 1, 2026
 * **Time Spent:** 2hrs and 20mins
 * **What I Worked On:**
