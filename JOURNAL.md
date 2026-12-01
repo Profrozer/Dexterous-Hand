@@ -4,7 +4,7 @@
 * But all will be revealed in here as said.
 * **Images that was shown in readme are old and just used for testing how dexterous hand works**
 
-# **Total Time Logged:** 1Day,6hrs & 20mins [31.25hrs]
+# **Total Time Logged:** 1Day,7hrs & 20mins [32.25hrs]
 **Software:** Autodesk Fusion  
 
 ## Entry 13 — December 2, 2026
